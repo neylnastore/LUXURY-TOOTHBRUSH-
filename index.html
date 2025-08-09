@@ -1,1 +1,801 @@
-sddd
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXURY HIGH-GRADE TOOTHBRUSH (6 pcs) - Importan.co</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+        }
+        
+        .price-badge {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .new-order-notification {
+            animation: slideIn 0.5s forwards, slideOut 0.5s forwards 2.5s;
+            transform: translateY(100%);
+        }
+        
+        @keyframes slideIn {
+            to { transform: translateY(0); }
+        }
+        
+        @keyframes slideOut {
+            from { transform: translateY(0); }
+            to { transform: translateY(-100%); opacity: 0; }
+        }
+        
+        .modal {
+            transition: opacity 0.3s ease;
+        }
+        
+        .modal-content {
+            transform: scale(0.9);
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        .modal.active .modal-content {
+            transform: scale(1);
+            opacity: 1;
+        }
+        
+        .floating-cta {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .counter {
+            transition: all 0.5s ease;
+        }
+        
+        .counter-updated {
+            color: #3b82f6;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- New Order Notification -->
+    <div id="newOrderNotification" class="new-order-notification fixed bottom-0 left-0 right-0 bg-white shadow-lg rounded-t-lg mx-4 z-50 max-w-md md:mx-auto md:left-auto md:right-4 overflow-hidden">
+        <div class="flex items-center p-3 border-b">
+            <div class="flex-shrink-0">
+                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold" id="notificationInitial">J</div>
+            </div>
+            <div class="ml-3 flex-1">
+                <p class="text-sm font-medium text-gray-900" id="notificationName">John dari Jakarta</p>
+                <p class="text-xs text-gray-500">Baru saja memesan produk ini</p>
+            </div>
+            <button onclick="closeNotification()" class="ml-2 text-gray-400 hover:text-gray-500">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://cdn.orderonline.id/uploads/images_5251691754398663364.jpg" alt="Importan.co Logo" class="h-10 w-auto">
+                <span class="ml-2 text-xl font-bold text-gray-800">Importan.co</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#features" class="text-gray-600 hover:text-blue-600 transition">Fitur</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-blue-600 transition">Testimoni</a>
+                <a href="#gallery" class="text-gray-600 hover:text-blue-600 transition">Galeri</a>
+                <a href="#order" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Beli Sekarang</a>
+            </div>
+            <button id="mobileMenuButton" class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
+                <a href="#features" class="text-gray-600 hover:text-blue-600 transition py-2">Fitur</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-blue-600 transition py-2">Testimoni</a>
+                <a href="#gallery" class="text-gray-600 hover:text-blue-600 transition py-2">Galeri</a>
+                <a href="#order" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-center">Beli Sekarang</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg py-12 md:py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800 leading-tight mb-4">
+                    LUXURY HIGH-GRADE TOOTHBRUSH <span class="text-blue-600">(6 pcs in 1 box)</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-6">Sikat gigi premium dengan bulu lembut dan desain ergonomis untuk pengalaman menyikat yang lebih baik.</p>
+                
+                <div class="flex items-center mb-6">
+                    <div class="flex items-center mr-4">
+                        <div class="text-yellow-400 mr-1">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-gray-700">4.9/5.0</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-user-friends text-blue-500 mr-1"></i>
+                        <span class="text-gray-700"><span id="viewersCounter" class="counter">1,248</span> Pembeli</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-4 mb-6 inline-block">
+                    <div class="flex items-center">
+                        <div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-bold mr-3">
+                            <span id="stockCounter" class="counter">57</span> TERSISA
+                        </div>
+                        <div class="text-sm text-gray-600">
+                            Promo berakhir dalam: <span id="countdown" class="font-bold text-red-600">23:59:59</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex items-center mb-6">
+                    <div class="price-badge bg-blue-600 text-white px-4 py-3 rounded-lg mr-4">
+                        <div class="text-sm">Harga Promo</div>
+                        <div class="text-2xl font-bold">Rp 185.000</div>
+                    </div>
+                    <div class="text-gray-500">
+                        <div class="text-sm line-through">Rp 306.000</div>
+                        <div class="text-green-600 font-medium">Hemat 40%</div>
+                    </div>
+                </div>
+                
+                <a href="#order" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300 inline-flex items-center">
+                    <i class="fas fa-shopping-cart mr-2"></i> BELI SEKARANG
+                </a>
+            </div>
+            
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://ae01.alicdn.com/kf/S3f26b7d9b3ef42329d0c0f41405eef52J.png" alt="Luxury High-Grade Toothbrush" class="rounded-lg shadow-xl max-w-full h-auto md:max-w-md transform hover:scale-105 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Solution Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Mengapa Anda Membutuhkan Sikat Gigi Premium Ini?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Sikat gigi biasa tidak memberikan perlindungan maksimal untuk gigi dan gusi Anda. Temukan perbedaan dengan sikat gigi premium kami.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-red-100 text-red-600 p-2 rounded-full mr-3">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Masalah dengan Sikat Gigi Biasa</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-2"></i>
+                            <span>Bulu kasar yang dapat melukai gusi</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-2"></i>
+                            <span>Gagang tidak ergonomis menyebabkan pegal</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-2"></i>
+                            <span>Mudah rusak dan bulu rontok</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-2"></i>
+                            <span>Tidak memberikan pembersihan maksimal</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-blue-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 text-blue-600 p-2 rounded-full mr-3">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Solusi dari Produk Kami</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Bulu ultra lembut dengan teknologi micro-fine</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Desain ergonomis untuk genggaman nyaman</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Material premium tahan lama</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Membersihkan lebih efektif hingga ke sela-sela gigi</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Fitur Unggulan Produk Kami</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Setiap detail dirancang untuk memberikan pengalaman menyikat gigi terbaik</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-broom text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Bulu Ultra Lembut</h3>
+                    <p class="text-gray-600 text-center">Dibuat dari 0.01mm micro-fine bristles yang lembut di gusi namun efektif membersihkan plak.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-hand-holding-heart text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Genggaman Ergonomis</h3>
+                    <p class="text-gray-600 text-center">Desain handle khusus mengurangi tekanan 30% pada pergelangan tangan saat menyikat.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Anti Bakteri</h3>
+                    <p class="text-gray-600 text-center">Material mengandung ion perak yang mencegah pertumbuhan bakteri pada bulu sikat.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-leaf text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Ramah Lingkungan</h3>
+                    <p class="text-gray-600 text-center">Handle biodegradable mengurangi dampak lingkungan dibanding sikat gigi plastik biasa.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-gem text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Tahan Lama</h3>
+                    <p class="text-gray-600 text-center">Bulu sikat khusus tidak mudah mekar bahkan setelah 3 bulan pemakaian rutin.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition">
+                    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-box-open text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Paket Hemat</h3>
+                    <p class="text-gray-600 text-center">6 pcs dalam 1 box, cukup untuk 6 bulan pemakaian (direkomendasikan ganti setiap 2 bulan).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Apa Kata Pelanggan Kami?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Testimoni asli dari pembeli yang sudah merasakan manfaat produk kami</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold mr-3">R</div>
+                        <div>
+                            <h4 class="font-bold">Rina - Ibu Rumah Tangga</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Anak-anak saya yang biasanya malas sikat gigi sekarang jadi rajin karena bulunya sangat lembut. Gusi mereka tidak lagi berdarah saat sikat gigi."</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center font-bold mr-3">A</div>
+                        <div>
+                            <h4 class="font-bold">Andi - Dokter Gigi</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Sebagai dokter gigi, saya merekomendasikan produk ini kepada pasien karena efektif membersihkan tanpa merusak enamel atau gusi."</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center font-bold mr-3">D</div>
+                        <div>
+                            <h4 class="font-bold">Dewi - Karyawan Kantor</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Gigi terasa sangat bersih setelah pakai ini. Bau mulut saya berkurang drastis dan gigi terlihat lebih putih dalam 2 minggu pemakaian."</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-yellow-100 text-yellow-600 flex items-center justify-center font-bold mr-3">B</div>
+                        <div>
+                            <h4 class="font-bold">Budi - Wiraswasta</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Harga memang lebih mahal dari sikat gigi biasa tapi sangat worth it. Sekarang seluruh keluarga pakai produk ini."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Galeri Produk</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Lihat lebih dekat kualitas premium dari sikat gigi kami</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="cursor-pointer" onclick="openModal('https://ae01.alicdn.com/kf/Sbdd99259661141a8b4d49e413e47c26fT.png')">
+                    <img src="https://ae01.alicdn.com/kf/Sbdd99259661141a8b4d49e413e47c26fT.png" alt="Toothbrush Close-up" class="rounded-lg w-full h-full object-cover hover:opacity-90 transition">
+                </div>
+                <div class="cursor-pointer" onclick="openModal('https://ae01.alicdn.com/kf/Scdf7a27fbf634145a58580d4fd6a23ceQ.png')">
+                    <img src="https://ae01.alicdn.com/kf/Scdf7a27fbf634145a58580d4fd6a23ceQ.png" alt="Toothbrush Package" class="rounded-lg w-full h-full object-cover hover:opacity-90 transition">
+                </div>
+                <div class="cursor-pointer" onclick="openModal('https://ae01.alicdn.com/kf/S27723776cc1e4cef86133952880180aeu.png')">
+                    <img src="https://ae01.alicdn.com/kf/S27723776cc1e4cef86133952880180aeu.png" alt="Toothbrush Bristles" class="rounded-lg w-full h-full object-cover hover:opacity-90 transition">
+                </div>
+                <div class="cursor-pointer" onclick="openModal('https://ae01.alicdn.com/kf/S40bdd7c29a9641c79b838f7c3a4df58ev.png')">
+                    <img src="https://ae01.alicdn.com/kf/S40bdd7c29a9641c79b838f7c3a4df58ev.png" alt="Toothbrush Set" class="rounded-lg w-full h-full object-cover hover:opacity-90 transition">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center opacity-0 pointer-events-none transition duration-300">
+        <div class="modal-content relative max-w-4xl w-full p-4">
+            <button onclick="closeModal()" class="absolute -top-12 right-0 text-white text-3xl hover:text-gray-300">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="modalImage" src="" alt="Enlarged Product Image" class="w-full h-auto rounded-lg">
+        </div>
+    </div>
+
+    <!-- Order Section -->
+    <section id="order" class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 md:p-12 shadow-sm">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">LUXURY HIGH-GRADE TOOTHBRUSH</h2>
+                        <p class="text-lg text-gray-600 mb-6">(6 pcs in 1 box) - Paket Hemat untuk 6 Bulan</p>
+                        
+                        <div class="flex items-center mb-6">
+                            <div class="price-badge bg-blue-600 text-white px-4 py-3 rounded-lg mr-4">
+                                <div class="text-sm">Harga Promo</div>
+                                <div class="text-2xl font-bold">Rp 185.000</div>
+                            </div>
+                            <div class="text-gray-500">
+                                <div class="text-sm line-through">Rp 306.000</div>
+                                <div class="text-green-600 font-medium">Hemat 40%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white rounded-lg shadow-md p-4 mb-6 inline-block">
+                            <div class="flex items-center">
+                                <div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-bold mr-3">
+                                    <span id="stockCounter2" class="counter">57</span> TERSISA
+                                </div>
+                                <div class="text-sm text-gray-600">
+                                    Promo berakhir dalam: <span id="countdown2" class="font-bold text-red-600">23:59:59</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-800 mb-2">Keuntungan Membeli Sekarang:</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Gratis ongkir ke seluruh Indonesia</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Bonus travel case senilai Rp 45.000</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Garansi 100% uang kembali jika tidak puas</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-1/2 bg-white rounded-xl p-6 shadow-lg">
+                        <h3 class="text-xl font-bold text-center mb-6">Form Pemesanan</h3>
+                        
+                        <!-- OrderOnline Embed Form -->
+                        <div class="ooef">
+                            <form class="orderonline-embed-form" data-username="vera" data-product-slug="luxury-high-grade-toothbrush" data-product-id="689731f0bee6b22e2f09f631" id="oo-embed-form-luxury-high-grade-toothbrush-2825" data-origin="orderonline">
+                                <div class="ooef-loader"><style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style><div aria-live="polite" role="status"><div>Loading...</div></div></div>
+                            </form>
+                        </div>
+                        <script>
+                            if (typeof xLogError != 'function') {
+                                var xLogError = function (error) {
+                                    var req = new XMLHttpRequest();
+                                    var payload = JSON.stringify({
+                                        url: document.location.href,
+                                        line: error.line,
+                                        stack: error.stack
+                                    });
+                                    var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                                    req.open('POST', 'https://api.orderonline.id/log', true);
+                                    req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                                    req.send(params);
+                                };
+                            }
+                            try {
+                                if (typeof xEmbedScript != 'function') {
+                                    var xEmbedScript = function () {
+                                        !function(w, d, e, v, id, t, s) {
+                                            if (d.getElementById(id)) return;
+                                            t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                            s = d.getElementsByTagName(e)[0];
+                                            s.parentNode.insertBefore(t, s);
+                                        }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                                    };
+                                }
+                                if (typeof xEmbedInit != 'function') {
+                                    var xEmbedInit = function (w, n) {
+                                        if (w.ooe) return;
+                                        n = w.ooe = function() {
+                                            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                        };
+                                        if (!w._ooe) w._ooe = n;
+                                        n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                                    };
+                                }
+                                xEmbedInit(window);
+                                ooe('setup', 'redirect', 'https://vera.orderonline.id');
+                                ooe('init', '5f1a7807a9bf807d6c63d963', '689731f0bee6b22e2f09f631', '689731f0bee6b22e2f09f632', 'oo-embed-form-luxury-high-grade-toothbrush-2825', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":false});
+                                if (!window.jQuery) {
+                                    !function(w, d, e, v, id, t, s) {
+                                        if (d.getElementById(id)) return;
+                                        t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                        t.addEventListener('load', xEmbedScript);
+                                        s = d.getElementsByTagName(e)[0];
+                                        s.parentNode.insertBefore(t, s);
+                                    }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                                } else {
+                                    xEmbedScript();
+                                }
+                            } catch (e) {
+                                xLogError(e);
+                                throw e;
+                            }
+                        </script>
+                        <!-- End OrderOnline Embed Code -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Pertanyaan yang Sering Diajukan</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Temukan jawaban atas pertanyaan Anda tentang produk kami</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="font-bold text-lg">Berapa lama sikat gigi ini bisa digunakan?</h3>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content mt-3 hidden">
+                        <p class="text-gray-600">Kami merekomendasikan penggantian setiap 2 bulan untuk menjaga efektivitas pembersihan. Paket 6 pcs ini cukup untuk 1 tahun pemakaian jika diganti setiap 2 bulan.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="font-bold text-lg">Apakah produk ini aman untuk gigi sensitif?</h3>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content mt-3 hidden">
+                        <p class="text-gray-600">Ya, bulu ultra lembut kami sangat cocok untuk gigi sensitif. Banyak pelanggan dengan gigi sensitif melaporkan pengalaman menyikat yang lebih nyaman setelah beralih ke produk kami.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="font-bold text-lg">Bagaimana cara perawatan sikat gigi ini?</h3>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content mt-3 hidden">
+                        <p class="text-gray-600">Cukup bilas dengan air setelah digunakan dan simpan di tempat kering. Tidak perlu perawatan khusus karena materialnya sudah anti bakteri.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="font-bold text-lg">Apakah ada garansi untuk produk ini?</h3>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content mt-3 hidden">
+                        <p class="text-gray-600">Kami memberikan garansi 100% uang kembali jika Anda tidak puas dengan produk kami dalam 30 hari setelah pembelian.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta fixed bottom-6 right-6 z-40">
+        <a href="#order" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-full shadow-lg flex items-center text-sm md:text-base">
+            <i class="fas fa-shopping-cart mr-2"></i> BELI SEKARANG
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="https://cdn.orderonline.id/uploads/images_5251691754398663364.jpg" alt="Importan.co Logo" class="h-10 w-auto">
+                        <span class="ml-2 text-xl font-bold">Importan.co</span>
+                    </div>
+                    <p class="mt-2 text-gray-400 text-sm">Produk-produk premium untuk kehidupan yang lebih baik.</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 Importan.co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuButton').addEventListener('click', function() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Image Modal
+        function openModal(imageSrc) {
+            const modal = document.getElementById('imageModal');
+            const modalImage = document.getElementById('modalImage');
+            
+            modalImage.src = imageSrc;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // New Order Notification
+        const names = ['Budi', 'Ani', 'Rina', 'Dewi', 'Agus', 'Siti', 'Joko', 'Linda'];
+        const cities = ['Jakarta', 'Bandung', 'Surabaya', 'Medan', 'Makassar', 'Semarang', 'Yogyakarta', 'Bali'];
+        
+        function showNewOrderNotification() {
+            const notification = document.getElementById('newOrderNotification');
+            const initial = document.getElementById('notificationInitial');
+            const name = document.getElementById('notificationName');
+            
+            const randomName = names[Math.floor(Math.random() * names.length)];
+            const randomCity = cities[Math.floor(Math.random() * cities.length)];
+            
+            initial.textContent = randomName.charAt(0);
+            name.textContent = `${randomName} dari ${randomCity}`;
+            
+            notification.style.display = 'block';
+            setTimeout(() => {
+                notification.classList.add('animate-slideIn');
+            }, 100);
+            
+            setTimeout(() => {
+                closeNotification();
+            }, 3000);
+        }
+        
+        function closeNotification() {
+            const notification = document.getElementById('newOrderNotification');
+            notification.classList.remove('animate-slideIn');
+            notification.classList.add('animate-slideOut');
+            
+            setTimeout(() => {
+                notification.style.display = 'none';
+                notification.classList.remove('animate-slideOut');
+                
+                // Schedule next notification
+                setTimeout(showNewOrderNotification, Math.random() * 15000 + 5000); // 5-20 seconds
+            }, 500);
+        }
+        
+        // Start showing notifications after page loads
+        setTimeout(showNewOrderNotification, 3000);
+
+        // Countdown Timer
+        function updateCountdown() {
+            let hours = 23;
+            let minutes = 59;
+            let seconds = 59;
+            
+            const timer = setInterval(function() {
+                seconds--;
+                
+                if (seconds < 0) {
+                    seconds = 59;
+                    minutes--;
+                }
+                
+                if (minutes < 0) {
+                    minutes = 59;
+                    hours--;
+                }
+                
+                if (hours < 0) {
+                    clearInterval(timer);
+                    hours = 0;
+                    minutes = 0;
+                    seconds = 0;
+                }
+                
+                const timeString = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                
+                document.getElementById('countdown').textContent = timeString;
+                document.getElementById('countdown2').textContent = timeString;
+            }, 1000);
+        }
+        
+        // Random Counter Updates
+        function updateRandomCounters() {
+            // Viewers counter
+            let viewers = 1248;
+            const viewersElement = document.getElementById('viewersCounter');
+            const viewersElement2 = document.getElementById('viewersCounter2');
+            
+            setInterval(function() {
+                viewers += Math.floor(Math.random() * 3);
+                viewersElement.textContent = viewers.toLocaleString();
+                if (viewersElement2) {
+                    viewersElement2.textContent = viewers.toLocaleString();
+                }
+                
+                // Highlight animation
+                viewersElement.classList.add('counter-updated');
+                setTimeout(() => {
+                    viewersElement.classList.remove('counter-updated');
+                }, 500);
+            }, 5000);
+            
+            // Stock counter
+            let stock = 57;
+            const stockElement = document.getElementById('stockCounter');
+            const stockElement2 = document.getElementById('stockCounter2');
+            
+            setInterval(function() {
+                if (stock > 0 && Math.random() > 0.7) {
+                    stock -= 1;
+                    stockElement.textContent = stock;
+                    stockElement2.textContent = stock;
+                    
+                    // Highlight animation
+                    stockElement.classList.add('counter-updated');
+                    stockElement2.classList.add('counter-updated');
+                    setTimeout(() => {
+                        stockElement.classList.remove('counter-updated');
+                        stockElement2.classList.remove('counter-updated');
+                    }, 500);
+                }
+            }, 8000);
+        }
+        
+        // Initialize everything when page loads
+        window.addEventListener('DOMContentLoaded', function() {
+            updateCountdown();
+            updateRandomCounters();
+        });
+    </script>
+</body>
+</html>
